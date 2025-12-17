@@ -1,0 +1,27 @@
+{
+  "name": "firstlandingpage",
+  "version": "0.0.1",
+  "description": "My First Landing Page",
+  "keywords": [
+    "Landing",
+    "Page"
+  ],
+  "homepage": "https://github.com/SmatamorosN04/FirstLandingPage#readme",
+  "bugs": {
+    "url": "https://github.com/SmatamorosN04/FirstLandingPage/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SmatamorosN04/FirstLandingPage.git"
+  },
+  "license": "MIT",
+  "author": "Sergio Matamoros smatamoros12@gmail.com",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "gh-pages -d src"
+  },
+  "dependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
